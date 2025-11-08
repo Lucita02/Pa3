@@ -1,0 +1,69 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+   display: flex;
+    flex-wrap: wrap;
+}
+
+/*INICIO*/
+#inicio{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: url('https://i.pinimg.com/originals/7e/43/f4/7e43f4d51873fd7545cf30ab1a0bbe12.png') no-repeat center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#contenido_inicio {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    padding: 20px;
+}
+
+#logo_texto {
+    font-family:"Rowdies", sans-serif;
+    color: rgb(250, 160, 175);
+    font-size:90px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+#inicio_descripcion {
+    color: rgb(146, 105, 180);
+    font-size: 130%;
+    font-weight: 300;
+    margin-bottom: 40px;
+    padding: 0 50px;
+    line-height: 1.5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.num {
+    text-decoration: none;
+    color: rgb(92, 84, 86);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#redes_sociales{
+    display: flex;
+    justify-content: center; 
+}
+
+.forma{
+    border-radius: 250px;
+    margin: 10px;
+    padding: 5px;
+}
+
+nav a:hover {
+    color: rgba(255, 0, 179, 0.8);
+}
